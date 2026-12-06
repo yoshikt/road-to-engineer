@@ -49,7 +49,7 @@ Windows の中に Linux サーバーを用意し、WordPress を **一つずつ�
 
 | Day | テーマ | 終わったらできていること |
 |---|---|---|
-| 7 | Web の仕組みと Apache | Windows のブラウザで `http://localhost` が開く |
+| [7](day07.md) | Web の仕組みと Apache | Windows のブラウザで `http://localhost` が開く |
 | 8 | Apache の設定 | 自作の HTML を公開できる |
 | 9 | PHP | PHP ページが表示される |
 | 10 | MariaDB と SQL の基礎 | WordPress 用の DB とユーザーを作れる |
